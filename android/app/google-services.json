@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "659635700443",
+    "project_id": "ecomalgeriawebsite",
+    "storage_bucket": "ecomalgeriawebsite.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659635700443:android:6c24fce8dbd5bdc0b282fe",
+        "android_client_info": {
+          "package_name": "com.ecommerce.ecommerce_algeria_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtKv9YWCaUmH6st4ZJXor7XrAAOq8ovqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
